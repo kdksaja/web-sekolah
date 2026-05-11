@@ -1,2 +1,115 @@
-<h1>Website Sekolah SMK</h1>
-<p>Auto deploy berhasil dijalankan</p>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SMK Digital School</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #07152f, #1e4ed8);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* background blur circle */
+    body::before,
+    body::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(10px);
+    }
+
+    body::before {
+      width: 300px;
+      height: 300px;
+      background: rgba(255,255,255,0.06);
+      top: -100px;
+      left: -100px;
+    }
+
+    body::after {
+      width: 250px;
+      height: 250px;
+      background: rgba(255,255,255,0.05);
+      bottom: -100px;
+      right: -100px;
+    }
+
+    .card {
+      width: 650px;
+      padding: 60px 40px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      z-index: 1;
+    }
+
+    h1 {
+      color: white;
+      font-size: 48px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    p {
+      color: #dbeafe;
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 35px;
+    }
+
+    .status {
+      display: inline-block;
+      padding: 14px 30px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #22c55e, #4ade80);
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      box-shadow: 0 4px 15px rgba(34,197,94,0.4);
+    }
+
+    .footer {
+      margin-top: 40px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>SMK Digital School</h1>
+
+    <p>
+      Website sekolah modern untuk informasi,
+      pembelajaran, dan teknologi masa depan.
+    </p>
+
+    <div class="status">
+      🚀 Deploy Otomatis Berhasil
+    </div>
+
+    <div class="footer">
+      © 2026 SMK Digital School • Powered by DevOps & Git Webhook
+    </div>
+  </div>
+
+</body>
+</html>
